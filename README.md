@@ -17,6 +17,7 @@ npm run build   # out/ 폴더에 정적 사이트 생성
 - `lib/tone.ts`: 카드별 밝기(정방향, 역방향)와 과거·현재·미래 흐름 문장. 카드 뜻을 바꾸면 함께 고칩니다.
 - `public/mucha/`: 앱에서 쓰는 무하풍 그림(AI로 제작). `mucha/publish.mjs`로 `mucha/`의 완성본에서 만들고, 카드별 이름 위치는 `lib/mucha.ts`에 적습니다.
 - `public/back.jpg`: 카드 뒷면. 180도 돌려도 똑같아야 합니다.
+- `app/opengraph-image.jpg`: 링크를 보낼 때 나오는 미리보기 그림. `mucha/og.html`을 고치고 `node mucha/og.mjs`로 다시 만듭니다. 제목과 설명, 사이트 주소는 `app/layout.tsx`에 있습니다.
 - 글꼴: 제목은 Diphylleia, 해설은 고운바탕 (`app/layout.tsx`)
 - `archive/`: 앱에서 뺀 것들 (비교 화면, SVG 도형 덱, 1909년 원판 그림). 배포본에는 들어가지 않습니다.
 - 오늘의 카드는 사용자의 브라우저에만 저장됩니다.

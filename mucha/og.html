@@ -1,0 +1,25 @@
+<!doctype html>
+<!-- 링크 미리보기 그림의 원본. 고친 뒤 node mucha/og.mjs 를 실행하면 app/opengraph-image.jpg 가 새로 만들어진다. -->
+<html lang="ko"><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Diphylleia&family=Gowun+Batang&display=block">
+<style>
+* { box-sizing: border-box; margin: 0; }
+body { width: 1200px; height: 630px; overflow: hidden; position: relative; background: #29474f; color: #f6ecd8; }
+.line { position: absolute; inset: 20px; border: 2px solid #c9a55c; }
+.line::after { content: ""; position: absolute; inset: 5px; border: 1px solid #c9a55c90; }
+.text { position: absolute; left: 84px; top: 0; height: 630px; display: flex; flex-direction: column; justify-content: center; }
+h1 { font: 400 70px/1.32 Diphylleia; white-space: nowrap; }
+p { font: 400 29px/1.5 "Gowun Batang"; color: #e6cf9c; margin-top: 26px; }
+.card { position: absolute; width: 262px; aspect-ratio: 9/16; border-radius: 14px; overflow: hidden; box-shadow: 0 14px 34px #0a1a1ea0; }
+.card img { width: 100%; height: 100%; display: block; }
+.card span { position: absolute; left: 12%; right: 12%; height: 7.5%; display: grid; place-items: center; font: 400 20px/1 Diphylleia; color: #5a2a2c; }
+.a { left: 602px; top: 104px; transform: rotate(-9deg); }
+.c { left: 868px; top: 104px; transform: rotate(9deg); }
+.b { left: 726px; top: 63px; width: 284px; }
+</style>
+<div class="line"></div>
+<div class="text"><h1>오늘, 어떤<br>카드를<br>만날까요?</h1><p>한 장으로 보는 오늘,<br>세 장으로 보는 이야기</p></div>
+<div class="card a"><img src="../public/mucha/18.jpg"><span style="top:89.55%">달</span></div>
+<div class="card c"><img src="../public/mucha/19.jpg"><span style="top:87.15%">태양</span></div>
+<div class="card b"><img src="../public/mucha/17.jpg"><span style="top:88.35%">별</span></div>
+</html>
