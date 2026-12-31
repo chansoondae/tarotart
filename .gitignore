@@ -1,0 +1,10 @@
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.env*
+.DS_Store
+# 다른 앱을 캡처한 참고 자료
+public/benchmark/
+vangogh/.last
